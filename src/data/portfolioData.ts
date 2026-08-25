@@ -1,0 +1,375 @@
+import { Project, SkillCategory, Service, ExperienceItem, EducationItem, ContactInfo } from '../types';
+
+export const PERSONAL_INFO: ContactInfo = {
+  name: 'Saurav Ambadas Kote',
+  title: 'Software Developer',
+  email: 'kotesaurav@gmail.com',
+  phone: '+91 7738957855',
+  location: 'Pune / Mumbai / Thane, India',
+  linkedin: 'https://www.linkedin.com/in/sauravkote',
+  github: 'https://github.com/saukote',
+  availability: 'Available for Full-time Roles & Projects',
+};
+
+export const HERO_METRICS = [
+  {
+    value: '1+',
+    unit: 'Year',
+    label: 'Professional Experience',
+    sublabel: 'Hands-on Software Development',
+  },
+  {
+    value: '3+',
+    unit: 'Portals',
+    label: 'Professional Projects',
+    sublabel: 'Enterprise Admin Systems',
+  },
+  {
+    value: 'Angular',
+    unit: 'Core',
+    label: 'Primary Frontend',
+    sublabel: 'TypeScript & Reusable UI',
+  },
+  {
+    value: 'Java + REST',
+    unit: 'Backend',
+    label: 'API & Microservices',
+    sublabel: 'Spring Boot & Postman Testing',
+  },
+];
+
+export const SKILL_CATEGORIES: SkillCategory[] = [
+  {
+    id: 'frontend',
+    title: 'Frontend Development',
+    description: 'Specialized in building single-page applications, dynamic data tables, and reusable modular UI components.',
+    skills: [
+      { name: 'Angular', description: 'Components, Services, Routing, Observables & RxJS', highlight: true },
+      { name: 'TypeScript', description: 'Strict typing, Interfaces, Generics & Modern ES6+', highlight: true },
+      { name: 'JavaScript', description: 'Core DOM manipulation, Async/Await & Event loops' },
+      { name: 'HTML5', description: 'Semantic structure, Accessibility & SEO best practices' },
+      { name: 'CSS3', description: 'Flexbox, Grid systems, Animations & Responsive layouts' },
+      { name: 'Bootstrap', description: 'Rapid grid layouts, UI utilities & Component styling' },
+    ],
+  },
+  {
+    id: 'backend',
+    title: 'Backend & API Engineering',
+    description: 'Basic backend API engineering with Java and Spring Boot, integrating reliable endpoints with client applications.',
+    skills: [
+      { name: 'Java', description: 'OOP fundamentals, Collections & Data Structures', highlight: true },
+      { name: 'Spring Boot', description: 'REST Controllers, Services & Basic CRUD endpoints', highlight: true },
+      { name: 'REST APIs', description: 'HTTP Verbs (GET, POST, PUT, DELETE), JSON formatting & Status codes', highlight: true },
+      { name: 'CRUD API Development', description: 'Database connectivity and resource management logic' },
+    ],
+  },
+  {
+    id: 'tools',
+    title: 'Tools & Workflow',
+    description: 'Modern development toolchain for version control, code editing, and rigorous API verification.',
+    skills: [
+      { name: 'Git', description: 'Version control, Branching workflows & Commit history', highlight: true },
+      { name: 'GitHub', description: 'Repository management & Team collaboration', highlight: true },
+      { name: 'VS Code', description: 'Frontend development, Extensions & Debugging' },
+      { name: 'IntelliJ IDEA', description: 'Java & Spring Boot development environment' },
+      { name: 'Postman', description: 'API endpoint testing, Payload verification & Header inspection', highlight: true },
+    ],
+  },
+  {
+    id: 'development',
+    title: 'Core Methodologies',
+    description: 'Applied engineering practices used to deliver clean, maintainable, and bug-free web software.',
+    skills: [
+      { name: 'Responsive Web Development', description: 'Multi-screen adaptive layouts across desktop, tablet, and mobile', highlight: true },
+      { name: 'Reusable UI Components', description: 'Modular architecture reducing duplicate code and maintenance overhead', highlight: true },
+      { name: 'Form Development', description: 'Complex dynamic multi-step and master forms' },
+      { name: 'Form Validation', description: 'Client-side boundary validation, Regex checks & Reactive error states', highlight: true },
+      { name: 'API Integration', description: 'HTTP clients, Error interception, Loader states & Token handling', highlight: true },
+      { name: 'Debugging & Troubleshooting', description: 'Browser DevTools, Network tab analysis & Console logging' },
+    ],
+  },
+];
+
+export const SERVICES: Service[] = [
+  {
+    number: '01',
+    title: 'Frontend Web Development',
+    tagline: 'Modern, performant client applications',
+    description: 'Develop responsive, highly accessible, and user-friendly web applications using Angular, TypeScript, JavaScript, HTML5, CSS3, and Bootstrap.',
+    deliverables: [
+      'Single-page application (SPA) architecture',
+      'Cross-device responsive grid layouts',
+      'Clean TypeScript code with strict typing',
+      'Optimal bundle and loading performance',
+    ],
+    technologies: ['Angular', 'TypeScript', 'HTML5', 'CSS3', 'Bootstrap'],
+  },
+  {
+    number: '02',
+    title: 'REST API Integration',
+    tagline: 'Flawless frontend-to-backend communication',
+    description: 'Seamlessly integrate RESTful APIs with Angular frontends, handling asynchronous data streams, CRUD operations, authentication headers, and error interceptors.',
+    deliverables: [
+      'Create, Read, Update, Delete (CRUD) pipelines',
+      'Comprehensive error handling and fallback states',
+      'Response parsing and data model mapping',
+      'Postman testing & payload validation',
+    ],
+    technologies: ['REST APIs', 'Angular HttpClient', 'RxJS', 'Postman'],
+  },
+  {
+    number: '03',
+    title: 'Basic Backend Development',
+    tagline: 'Robust Java & Spring Boot micro-services',
+    description: 'Build foundational backend REST APIs using Java and Spring Boot, establishing clear routing structures and controller layers for web apps.',
+    deliverables: [
+      'Spring Boot REST Controllers & Endpoints',
+      'JSON request/response structuring',
+      'Basic CRUD service logic & Data handling',
+      'Clean OOP architecture principles',
+    ],
+    technologies: ['Java', 'Spring Boot', 'RESTful Services', 'IntelliJ IDEA'],
+  },
+  {
+    number: '04',
+    title: 'Form Development & Validation',
+    tagline: 'Interactive, error-resilient user inputs',
+    description: 'Construct complex reactive and template-driven forms complete with dynamic validation, custom error messaging, and intuitive user feedback.',
+    deliverables: [
+      'Reactive & Template-driven forms',
+      'Synchronous & asynchronous field validations',
+      'Custom Regex validation patterns',
+      'State-aware submit button behaviors',
+    ],
+    technologies: ['Angular Reactive Forms', 'TypeScript', 'Form Controls', 'UX Feedback'],
+  },
+  {
+    number: '05',
+    title: 'Admin Dashboard & Portal Development',
+    tagline: 'Enterprise-grade operational interfaces',
+    description: 'Engineer full-featured management dashboards and vendor portals with reusable UI widgets, data filtering, master management, and role-based views.',
+    deliverables: [
+      'Master data management panels',
+      'Secure login & session state management',
+      'Interactive data tables and action menus',
+      'Role-tailored navigation & workflows',
+    ],
+    technologies: ['Angular', 'Bootstrap', 'REST APIs', 'Component Architecture'],
+  },
+];
+
+export const EXPERIENCE: ExperienceItem[] = [
+  {
+    role: 'Software Developer',
+    company: 'Springware IT Service',
+    location: 'Pune, India',
+    period: 'May 2025 – Present',
+    status: 'Current Role',
+    summary: 'Developing enterprise-grade web applications and administrative dashboards using Angular and Java Spring Boot, focusing on responsive UI engineering, REST API integration, and master data management systems.',
+    responsibilities: [
+      'Developed responsive web applications using Angular, HTML, CSS, Bootstrap, and TypeScript.',
+      'Created reusable UI components, forms, validations, and user-friendly interfaces.',
+      'Integrated REST APIs for Create, Get, Update, and Delete (CRUD) operations.',
+      'Worked with Java and Spring Boot for basic backend API development.',
+      'Tested and debugged API endpoints thoroughly using Postman.',
+      'Engineered core business modules: Brand Master, Model Master, Vehicle Master, Route Management, and Vendor Management.',
+      'Identified and resolved UI defects, browser inconsistencies, and asynchronous API integration problems.',
+      'Leveraged Git and GitHub for clean source-code management, branching, and team collaboration.',
+      'Coordinated actively with backend developers for seamless endpoint contract alignment and smooth API integration.',
+    ],
+    modules: [
+      'Brand Master',
+      'Model Master',
+      'Vehicle Master',
+      'Route Management',
+      'Vendor Management',
+    ],
+    technologies: [
+      'Angular',
+      'TypeScript',
+      'Java',
+      'Spring Boot',
+      'REST APIs',
+      'Bootstrap',
+      'Postman',
+      'Git/GitHub',
+    ],
+  },
+];
+
+export const PROJECTS: Project[] = [
+  {
+    id: 'smartpost-admin',
+    title: 'SmartPost Admin Portal',
+    tagline: 'Comprehensive Fleet & Route Management System',
+    category: 'Enterprise Admin Portal',
+    featured: true,
+    summary: 'An enterprise-grade administrative portal engineered to streamline vehicle fleet operations, brand/model catalogues, route tracking, and administrative business data via a clean, responsive dashboard.',
+    description: 'The SmartPost Admin Portal is a mission-critical web application built to centralize logistics, vehicle fleets, route planning, and vendor administration. Developed with Angular and TypeScript, the portal features a modular component hierarchy, custom authentication guards, and comprehensive REST API integration with real-time feedback for administrative operators.',
+    technologies: [
+      'Angular',
+      'TypeScript',
+      'JavaScript',
+      'HTML5',
+      'CSS3',
+      'Bootstrap',
+      'REST APIs',
+      'Postman',
+    ],
+    contributions: [
+      'Engineered responsive UI layouts from ground up using Angular and Bootstrap.',
+      'Built reusable Angular component libraries for data tables, modal dialogs, and action bars.',
+      'Implemented secure login functionality with token-based authentication and logout API lifecycle.',
+      'Developed end-to-end Master modules: Vehicle Master, Brand Master, and Model Master.',
+      'Architected Route Management interface enabling multi-stop route creation and live status updates.',
+      'Integrated full CRUD REST APIs with robust response mapping and error interception.',
+      'Implemented client-side reactive form validations with clear inline error messaging.',
+      'Handled API response edge-cases, network timeouts, and structured error notifications.',
+      'Tested and validated all API endpoints using Postman collection test scripts.',
+    ],
+    modules: [
+      'Authentication & Session Management',
+      'Vehicle Master (Fleet Registry & Status)',
+      'Brand Master (Manufacturer Catalog)',
+      'Model Master (Vehicle Specifications)',
+      'Route Management (Origin, Destination & Waypoints)',
+      'Vendor Management & Audit Logs',
+    ],
+    architectureNotes: 'Modular Angular architecture structured around feature modules, core services, and shared UI widgets. Employs Angular reactive forms and HTTP interceptors for authenticated API sessions.',
+    metrics: [
+      { label: 'Modules Delivered', value: '5+ Masters' },
+      { label: 'API Endpoints Connected', value: '25+' },
+      { label: 'Form Validations', value: '100% Client-side Coverage' },
+    ],
+  },
+  {
+    id: 'smartpost-vendor',
+    title: 'SmartPost Vendor Portal',
+    tagline: 'Vendor Logistics & Route Management Platform',
+    category: 'Vendor Management Portal',
+    featured: false,
+    summary: 'A dedicated, lightweight web portal enabling external logistics vendors to manage operational routes, track schedules, and submit real-time updates through a clean, intuitive interface.',
+    description: 'Designed specifically for external logistics partners, the SmartPost Vendor Portal provides vendors with a streamlined workspace to inspect assigned delivery routes, manage vehicle allocations, update trip statuses, and submit reports with minimal operational friction.',
+    technologies: [
+      'Angular',
+      'TypeScript',
+      'JavaScript',
+      'HTML5',
+      'CSS3',
+      'Bootstrap',
+      'REST APIs',
+      'Postman',
+    ],
+    contributions: [
+      'Built responsive vendor portal UI optimized for desktop and tablet screens.',
+      'Implemented Route Management views tailored specifically for vendor permission levels.',
+      'Integrated Route CRUD REST APIs allowing vendors to update live transit milestones.',
+      'Developed reusable form components for route parameter updates and incident logs.',
+      'Added strict form validation ensuring accurate payload dispatch to backend services.',
+      'Resolved complex UI defects, layout shifts, and responsive table overflow issues.',
+      'Debugged asynchronous API payload issues in collaboration with backend teams.',
+      'Conducted rigorous Postman endpoint verification across all vendor workflows.',
+    ],
+    modules: [
+      'Vendor Dashboard & Summary View',
+      'Assigned Route Management',
+      'Route Transit Status Update Module',
+      'Vendor Profile & Operational Preferences',
+    ],
+    architectureNotes: 'Lightweight client architecture focused on fast data synchronization, minimal network footprint, and immediate validation feedback.',
+    metrics: [
+      { label: 'Target Audience', value: 'Logistics Vendors' },
+      { label: 'CRUD Capability', value: 'Real-time Route Operations' },
+      { label: 'Responsive Coverage', value: '100% Mobile & Desktop' },
+    ],
+  },
+  {
+    id: 'mahaspeed-admin',
+    title: 'MahaSpeed Admin Portal',
+    tagline: 'Operations, Fine & Expense Management Dashboard',
+    category: 'Operations Management Portal',
+    featured: false,
+    summary: 'An operational control center used to manage traffic compliance records, penalty fines, fleet expense tracking, and organizational business workflows via dynamic forms.',
+    description: 'The MahaSpeed Admin Portal manages high-volume operational records including traffic fine tracking, fleet operational expenses, and driver compliance data. It delivers dynamic data-driven form interfaces that adapt dynamically to varying penalty codes and expense categories.',
+    technologies: [
+      'Angular',
+      'TypeScript',
+      'JavaScript',
+      'HTML5',
+      'CSS3',
+      'Bootstrap',
+      'REST APIs',
+    ],
+    contributions: [
+      'Constructed responsive admin dashboard layouts with intuitive navigation and breadcrumbs.',
+      'Developed Fine Management module for penalty recording, dispute handling, and status tracking.',
+      'Implemented Expenses Master to categorize and log operational fleet expenditures.',
+      'Engineered dynamic form generators adapting field requirements based on transaction categories.',
+      'Implemented robust reactive form validation with automated monetary calculations.',
+      'Connected REST APIs with custom data-transformation pipelines for dashboard charts.',
+      'Crafted modular, reusable Angular UI widgets for status badges, alert toasts, and modals.',
+      'Diagnosed and fixed UI performance bottlenecks and heavy DOM rendering cycles.',
+    ],
+    modules: [
+      'Executive Operations Dashboard',
+      'Fine Management (Violations, Penalties & Status)',
+      'Expenses Master (Fuel, Tolls, Maintenance)',
+      'Dynamic Transaction Form Engine',
+      'Export & Audit Reports',
+    ],
+    architectureNotes: 'Custom dynamic form engine coupled with Angular Reactive Forms for multi-condition data entry and instant validation feedback.',
+    metrics: [
+      { label: 'Key Modules', value: 'Fine & Expenses Master' },
+      { label: 'Dynamic Forms', value: 'Category-driven inputs' },
+      { label: 'UI Optimization', value: 'Zero rendering lag' },
+    ],
+  },
+];
+
+export const EDUCATION: EducationItem[] = [
+  {
+    degree: 'Bachelor of Computer Applications — BCA',
+    institution: 'Vikas College Information Center',
+    university: 'Tilak Maharashtra University',
+    year: 'Graduated: 2024',
+    academics: [
+      { label: 'Degree', score: 'BCA (2024)' },
+      { label: 'HSC', score: '80%' },
+      { label: 'SSC', score: '68%' },
+    ],
+    details: 'Comprehensive coursework covering Data Structures, Object-Oriented Programming in Java, Database Management Systems, Web Technologies, Software Engineering, and Operating Systems.',
+  },
+];
+
+export const PROFESSIONAL_HIGHLIGHTS = [
+  {
+    title: 'Responsive Web Applications',
+    description: 'Pixel-perfect, mobile-friendly interfaces crafted with Angular, Bootstrap, and modern CSS.',
+    icon: 'Layout',
+  },
+  {
+    title: 'REST API Integration',
+    description: 'Seamless frontend-backend communication with robust CRUD pipelines and Postman verification.',
+    icon: 'Network',
+  },
+  {
+    title: 'Angular Development',
+    description: 'Component architecture, reactive forms, observables, and clean TypeScript implementation.',
+    icon: 'Code2',
+  },
+  {
+    title: 'CRUD Operations',
+    description: 'Complete data lifecycle management across vehicle, brand, model, and route masters.',
+    icon: 'Database',
+  },
+  {
+    title: 'Admin Portal Development',
+    description: 'Enterprise dashboards with secure auth, dynamic forms, and comprehensive data tables.',
+    icon: 'SlidersHorizontal',
+  },
+  {
+    title: 'Java & Spring Boot',
+    description: 'Foundational backend engineering with REST controllers, services, and OOP principles.',
+    icon: 'Server',
+  },
+];
